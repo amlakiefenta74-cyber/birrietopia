@@ -1,0 +1,16 @@
+
+> vite_react_shadcn_ts@0.0.0 build
+> vite build
+
+[31mfailed to load config from C:\Users\user\Desktop\birretopia\birrietopia-main\vite.config.ts[39m
+[31merror during build:
+Error: spawn EPERM
+    at ChildProcess.spawn (node:internal/child_process:421:11)
+    at Object.spawn (node:child_process:796:9)
+    at ensureServiceIsRunning (C:\Users\user\Desktop\birretopia\birrietopia-main\node_modules\esbuild\lib\main.js:1975:29)
+    at build (C:\Users\user\Desktop\birretopia\birrietopia-main\node_modules\esbuild\lib\main.js:1873:26)
+    at bundleConfigFile (file:///C:/Users/user/Desktop/birretopia/birrietopia-main/node_modules/vite/dist/node/chunks/dep-C6uTJdX2.js:66828:24)
+    at loadConfigFromFile (file:///C:/Users/user/Desktop/birretopia/birrietopia-main/node_modules/vite/dist/node/chunks/dep-C6uTJdX2.js:66798:27)
+    at resolveConfig (file:///C:/Users/user/Desktop/birretopia/birrietopia-main/node_modules/vite/dist/node/chunks/dep-C6uTJdX2.js:66399:30)
+    at build (file:///C:/Users/user/Desktop/birretopia/birrietopia-main/node_modules/vite/dist/node/chunks/dep-C6uTJdX2.js:65487:24)
+    at CAC.<anonymous> (file:///C:/Users/user/Desktop/birretopia/birrietopia-main/node_modules/vite/dist/node/cli.js:829:11)[39m
