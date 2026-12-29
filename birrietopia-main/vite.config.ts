@@ -90,19 +90,6 @@ export default defineConfig({
   ],
   build: {
     target: "es2020",
-    rollupOptions: {
-      output: {
-        manualChunks(id) {
-          if (!id.includes("node_modules")) return undefined;
-          if (id.includes("react") || id.includes("react-router-dom")) return "react-core";
-          if (id.includes("@tanstack") || id.includes("dexie") || id.includes("@supabase")) return "data-core";
-          if (id.includes("recharts")) return "charts";
-          if (id.includes("jspdf") || id.includes("html2canvas") || id.includes("dompurify")) return "pdf-export";
-          if (id.includes("@radix-ui") || id.includes("lucide-react") || id.includes("sonner")) return "ui-kit";
-          return "vendor";
-        },
-      },
-    },
   },
   resolve: {
     alias: {

@@ -1,0 +1,13 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
+# The app lives in birrietopia-main/. Its dependencies are installed with npm here
+# because package-lock.json is the up-to-date lockfile (the bun ones are stale).
+[build]
+  command = "cd birrietopia-main && npm ci && npm run build"
+  publish = "birrietopia-main/dist"
+
+# Client-side routing: serve the app for every path that isn't a real file.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

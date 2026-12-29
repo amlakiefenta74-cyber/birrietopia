@@ -73,6 +73,8 @@ export default function Invoices() {
     setShowAdd(false);
   };
 
+  const now = new Date();
+
   const getStatusColor = (inv: Invoice) => {
     if (inv.status === 'paid') return 'text-blue-600 bg-blue-50 dark:bg-blue-900/30';
     const isOverdueInv = inv.dueDate && new Date(inv.dueDate) < now;
